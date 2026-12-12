@@ -18,6 +18,10 @@ path = "/link-meta"
 function = "fast-sync"
 path = "/api/fast-sync"
 
+[[edge_functions]]
+function = "env-probe"
+path = "/api/env-probe"
+
 # Redirect all routes to index.html
 # Note: Edge functions take precedence over redirects.
 # will be handled by edge functions before this redirect rule applies
